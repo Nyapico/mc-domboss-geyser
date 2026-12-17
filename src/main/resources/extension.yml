@@ -1,0 +1,7 @@
+name: DomBossGeyser
+id: dombossgeyser
+main: net.domcraft.bossgeyser.DomBossGeyser
+api: 2.12.0
+version: "${version}"
+authors:
+  - Nyapico_
